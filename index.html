@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Название</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Шапка -->
+    <header>
+        <div class="container">
+            <nav class="navbar">
+                <a href="#" class="logo">Название компании</a>
+                <ul class="nav-menu">
+                    <li><a href="#home">Главная</a></li>
+                    <li><a href="#services">Услуги</a></li>
+                    <li><a href="#portfolio">Портфолио</a></li>
+                    <li><a href="#about">О нас</a></li>
+                    <li><a href="#testimonials">Отзывы</a></li>
+                    <li><a href="#contact">Контакты</a></li>
+                </ul>
+                <div class="hamburger">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Герой секция -->
+    <section class="hero" id="home">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Организация концертов и шоу под ключ</h1>
+                <p>Работаем с топовыми артистами, организация мероприятий любой сложности с 2010 года</p>
+                <a href="#contact" class="btn">Оставить заявку</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Услуги -->
+    <section id="services">
+        <div class="container">
+            <div class="section-title">
+                <h2>Наши услуги</h2>
+                <p>Полный цикл организации мероприятий</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-microphone-alt"></i>
+                    </div>
+                    <h3>Концертная организация</h3>
+                    <p>Полный цикл: от идеи до реализации. Звук, свет, сцена, логистика.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <h3>Бронирование артистов</h3>
+                    <p>Приглашение российских и зарубежных звезд любой величины.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-calendar-alt"></i>
+                    </div>
+                    <h3>Продюсирование турне</h3>
+                    <p>Организация концертных туров по России и СНГ.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Портфолио -->
+    <section id="portfolio" style="background-color: #f9f9f9;">
+        <div class="container">
+            <div class="section-title">
+                <h2>Наше портфолио</h2>
+                <p>Более X успешных мероприятий</p>
+            </div>
+            <div class="portfolio-filter">
+                <button class="filter-btn active" data-filter="all">Все</button>
+                <button class="filter-btn" data-filter="concerts">Концерты</button>
+                <button class="filter-btn" data-filter="festivals">Фестивали</button>
+                <button class="filter-btn" data-filter="corporate">Корпоративы</button>
+            </div>
+            <div class="portfolio-grid">
+                <!-- Элемент 1 -->
+                <div class="portfolio-item" data-category="concerts">
+                    <img src="https://images.unsplash.com/photo-1464375117522-1311d6a5b81f?ixlib=rb-4.0.3" alt="Концерт" class="portfolio-img">
+                    <div class="portfolio-overlay">
+                        <h3>Summer Fest 2023</h3>
+                        <p>Москва, стадион Лужники</p>
+                    </div>
+                </div>
+                <!-- Элемент 2 -->
+                <div class="portfolio-item" data-category="festivals">
+                    <img src="https://images.unsplash.com/photo-1472653431158-6364773b2a56?ixlib=rb-4.0.3" alt="Фестиваль" class="portfolio-img">
+                    <div class="portfolio-overlay">
+                        <h3>Jazz Under Stars</h3>
+                        <p>Санкт-Петербург, Елагин остров</p>
+                    </div>
+                </div>
+                <!-- Элемент 3 -->
+                <div class="portfolio-item" data-category="corporate">
+                    <img src="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?ixlib=rb-4.0.3" alt="Корпоратив" class="portfolio-img">
+                    <div class="portfolio-overlay">
+                        <h3>Гала-ужин TechCorp</h3>
+                        <p>Корпоративное мероприятие</p>
+                    </div>
+                </div>
+                <!-- Добавьте еще элементы по аналогии -->
+            </div>
+        </div>
+    </section>
+
+    <!-- О нас -->
+    <section id="about">
+        <div class="container">
+            <div class="section-title">
+                <h2>О нашем агентстве</h2>
+                <p>Профессионалы в организации событий</p>
+            </div>
+            <div class="about-content">
+                <div class="stats">
+                    <div class="stat-item">
+                        <h3>13+</h3>
+                        <p>Лет опыта</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3>500+</h3>
+                        <p>Мероприятий</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3>200+</h3>
+                        <p>Артистов</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3>50+</h3>
+                        <p>Городов</p>
+                    </div>
+                </div>
+                <div class="about-text">
+                    <p>Мы - команда профессионалов с многолетним опытом в организации концертов, фестивалей и корпоративных мероприятий. Наши ключевые преимущества:</p>
+                    <ul>
+                        <li>Прямые контракты с артистами</li>
+                        <li>Собственное звуковое и световое оборудование</li>
+                        <li>Организация в 50+ городах России и СНГ</li>
+                        <li>Команда из 30+ профильных специалистов</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Отзывы -->
+    <section id="testimonials" class="testimonials">
+        <div class="container">
+            <div class="section-title">
+                <h2>Отзывы клиентов</h2>
+                <p>Что говорят наши партнеры</p>
+            </div>
+            <div class="testimonial-slider">
+                <div class="testimonial-item">
+                    <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Клиент" class="client-photo">
+                    <p class="quote">"Работали с MusicPro Events над корпоративным праздником на 500 человек. Организация безупречная - от первого звонка до финального аккорда. Артисты приехали вовремя, звук и свет - идеальные!"</p>
+                    <div class="client-info">
+                        <h4>Дмитрий Соколов</h4>
+                        <p>Директор по маркетингу, GlobalTech</p>
+                    </div>
+                </div>
+                <!-- Добавьте больше отзывов по аналогии -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Контакты -->
+    <section id="contact">
+        <div class="container">
+            <div class="section-title">
+                <h2>Свяжитесь с нами</h2>
+                <p>Готовы обсудить ваш проект</p>
+            </div>
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <h3>Контакты</h3>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div>
+                            <p>Москва, ул. Тверская, 18</p>
+                            <p>БЦ "Central Plaza", офис 305</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div>
+                            <p>+7 (495) 123-45-67</p>
+                            <p>+7 (916) 765-43-21 (WhatsApp/Telegram)</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div>
+                            <p>booking@musicpro.ru</p>
+                            <p>info@musicpro.ru</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div>
+                            <p>Пн-Пт: 10:00 - 19:00</p>
+                            <p>Сб-Вс: по договоренности</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <form id="bookingForm">
+                        <div class="form-group">
+                            <label for="name">Имя</label>
+                            <input type="text" id="name" class="form-control" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Телефон</label>
+                            <input type="tel" id="phone" class="form-control" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" class="form-control" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="event">Тип мероприятия</label>
+                            <select id="event" class="form-control" required>
+                                <option value="">Выберите тип</option>
+                                <option value="concert">Концерт</option>
+                                <option value="festival">Фестиваль</option>
+                                <option value="corporate">Корпоратив</option>
+                                <option value="other">Другое</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Детали мероприятия</label>
+                            <textarea id="message" class="form-control"></textarea>
+                        </div>
+                        <button type="submit" class="btn">Отправить заявку</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Футер -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3>MusicPro Events</h3>
+                    <p>Профессиональная организация концертов, фестивалей и корпоративных мероприятий с 2010 года.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                        <a href="#"><i class="fab fa-telegram"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h3>Услуги</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">Организация концертов</a></li>
+                        <li><a href="#">Бронирование артистов</a></li>
+                        <li><a href="#">Продюсирование турне</a></li>
+                        <li><a href="#">Корпоративные мероприятия</a></li>
+                        <li><a href="#">Фестивали под ключ</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Быстрые ссылки</h3>
+                    <ul class="footer-links">
+                        <li><a href="#home">Главная</a></li>
+                        <li><a href="#services">Услуги</a></li>
+                        <li><a href="#portfolio">Портфолио</a></li>
+                        <li><a href="#about">О нас</a></li>
+                        <li><a href="#contact">Контакты</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Подписка</h3>
+                    <p>Будьте в курсе наших событий и эксклюзивных предложений</p>
+                    <form class="subscribe-form">
+                        <input type="email" placeholder="Ваш Email" class="form-control" style="margin-bottom: 10px;">
+                        <button type="submit" class="btn">Подписаться</button>
+                    </form>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; Название. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
